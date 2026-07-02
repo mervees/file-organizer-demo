@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+report_*.csv
+dryrun_report_*.csv
+organized/
+.DS_Store

@@ -1,0 +1,15 @@
+﻿row_in_mapping,original_name,moved_to,category,status,details
+2,Invoice 2024 - Final (1).PDF,Invoices/invoice_2024_final_1.pdf,Invoices,RENAMED & MOVED,Renamed to clean format
+3,invoice scan #2.pdf,Invoices/invoice_scan_2.pdf,Invoices,RENAMED & MOVED,Renamed to clean format
+4,Meeting Notes   March.docx,Documents/meeting_notes_march.docx,Documents,RENAMED & MOVED,Renamed to clean format
+5,old contract DRAFT.docx,Documents/contract_acme_2026.docx,Documents,RENAMED & MOVED,Renamed to clean format
+6,Q1 Budget REPORT.xlsx,Finance/q1_budget_report.xlsx,Finance,RENAMED & MOVED,Renamed to clean format
+7,IMG 0001.JPG,Photos/img_0001.jpg,Photos,RENAMED & MOVED,Renamed to clean format
+8,IMG_0002.jpg,Photos/img_0002.jpg,Photos,RENAMED & MOVED,Renamed to clean format
+9,img_0003.jpg,Photos/img_0003.jpg,Photos,MOVED,Name was already clean
+10,Report (copy).PDF,Reports/report_copy.pdf,Reports,RENAMED & MOVED,Renamed to clean format
+11,report copy.pdf,Reports/report_copy_1.pdf,Reports,RENAMED & MOVED,Name was taken — saved as 'report_copy_1.pdf' instead
+12,temp notes.txt,,,SKIPPED,Missing or invalid 'category' cell
+13,missing_file.pdf,,Archive,SKIPPED,File not found in the source folder
+14,Invoice 2024 - Final (1).PDF,,Invoices,SKIPPED,Duplicate row — this file was already handled by an earlier row
+,random_download.zip,,,UNLISTED,In the source folder but not in the mapping file — left untouched
